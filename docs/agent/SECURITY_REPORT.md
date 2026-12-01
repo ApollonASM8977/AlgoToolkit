@@ -4,7 +4,7 @@ Généré le 2026-12-01 par `security-kit/security_report.py` depuis GitHub (`Ap
 
 | Contrôle | État |
 |---|---|
-| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 0 dépendance(s) vulnérable(s), 0 constat(s) de code (success, `stg` `aa37980`, le 2026-12-01) : https://github.com/ApollonASM8977/AlgoToolkit/actions/runs/46727609831 |
+| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 0 dépendance(s) vulnérable(s), 0 constat(s) de code (success, `stg` `9a121c1`, le 2026-12-01) : https://github.com/ApollonASM8977/AlgoToolkit/actions/runs/46729245440 |
 | Alertes Dependabot | 0 ouverte(s) |
 | Alertes CodeQL (code scanning) | 0 ouverte(s) |
 | Alertes secret scanning de GitHub | 0 ouverte(s) |
